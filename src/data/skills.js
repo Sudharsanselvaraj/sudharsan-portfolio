@@ -1,0 +1,66 @@
+export const SKILL_CATEGORIES = [
+  {
+    id: 'agentic',
+    label: 'Agentic AI & LLMs',
+    icon: '🤖',
+    color: '#7C5CFF',
+    skills: [
+      'LangChain', 'OpenAI API', 'HuggingFace', 'ChromaDB',
+      'RAG Pipelines', 'MCP Integration', 'Fine-tuning LLMs',
+      'Prompt Engineering', 'Vector Databases', 'Multi-modal LLMs',
+      'Zero-Shot Inference', 'Semantic Embeddings', 'Sentence-BERT',
+      'Agentic Workflows', 'Tool Calling', 'Generative AI (AWS)',
+    ],
+  },
+  {
+    id: 'backend',
+    label: 'Backend & Infrastructure',
+    icon: '⚙️',
+    color: '#00D4FF',
+    skills: [
+      'FastAPI', 'PostgreSQL', 'Redis', 'Celery', 'Docker',
+      'AWS', 'CI/CD Pipelines', 'Playwright', 'Selenium',
+      'Distributed Systems', 'Task Orchestration', 'REST APIs',
+      'Microservices', 'Web Scraping', 'Browser Automation',
+      'Cloud Deployment', 'Git/GitHub',
+    ],
+  },
+  {
+    id: 'aiml',
+    label: 'AI / ML & Computer Vision',
+    icon: '🧠',
+    color: '#FF6B6B',
+    skills: [
+      'PyTorch', 'TensorFlow', 'Keras', 'Scikit-learn', 'XGBoost',
+      'OpenCV', 'YOLOv8', 'MediaPipe', 'Vision Transformers (ViT)',
+      'GANs', 'EfficientNetB4', 'DenseNet201', 'Inception-ResNet V2',
+      'Random Forest', 'CNN', 'Transfer Learning', 'NLP Pipelines',
+      'TF-IDF', 'Object Detection', 'Gaze Tracking',
+    ],
+  },
+  {
+    id: 'embedded',
+    label: 'Embedded, Quantum & Geospatial',
+    icon: '🛰️',
+    color: '#1D9E75',
+    skills: [
+      'Arduino', 'ESP32', 'ESP32-CAM', 'ESP8266', 'ROS',
+      'Sensor Fusion', 'IoT Dashboards', 'Qiskit', "Shor's Algorithm",
+      "Grover's Algorithm", 'Quantum Simulators', 'GNSS-Denied Navigation',
+      'Geospatial AI', 'DXF/CAD Parsing', 'Mapbox', 'OSMnx',
+      'NASA FIRMS/VIIRS', 'Orbital Mechanics', 'SGP4',
+    ],
+  },
+  {
+    id: 'languages',
+    label: 'Languages & Data Science',
+    icon: '💻',
+    color: '#BA7517',
+    skills: [
+      'Python', 'C', 'C++', 'JavaScript', 'TypeScript',
+      'HTML', 'CSS', 'SQL', 'NumPy', 'Pandas',
+      'Matplotlib', 'Jupyter', 'Google Colab',
+      'Feature Engineering', 'Data Annotation',
+    ],
+  },
+]
